@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "1d4859df1e40914c",
+    "type": "split",
+    "children": [
+      {
+        "id": "27b7a4b6ba7fa4f6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e958c80e54147689",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PowerShell CheatSheet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PowerShell CheatSheet"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "183bc1f3236d1cba",
+    "type": "split",
+    "children": [
+      {
+        "id": "6adbec6ffabf1723",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "948335d79a95c49f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d7891da10421d27a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1bb3655eed0aa312",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3f926201773cb9db",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0a9fa40614a1fe3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b741715e24a17c9c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "PowerShell Olympics.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "64992f3deeb37930",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "aebd248693b37b71",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a5ea772fe0e899c0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f0b9043bd7412510",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e958c80e54147689",
+  "lastOpenFiles": [
+    "MCSA/PowerShell-7-Cheatsheet.md",
+    "MCSA/Unconfirmed 679018.crdownload",
+    "MCSA/Linux-LPIC-Cheat-Sheet.md",
+    "MCSA/Unconfirmed 136682.crdownload",
+    "PowerShell Olympics.md",
+    "PowerShell CheatSheet.md",
+    "Learn SANS Sec 504 with Ravin.md",
+    "MCSA/What is MCSA ....md",
+    "MCSA/Learn PowerShell with PowerShell Inventor.md",
+    "MCSA/MCSA_Windows_Server_Cybersecurity_Roadmap.md",
+    "MCSA/powershell-scripting-powershell-7.6.pdf",
+    "MCSA/Unconfirmed 413478.crdownload",
+    "MCSA_Windows_Server_Cybersecurity_Roadmap.md",
+    "MCSA",
+    "Pasted image 20261208142834.png",
+    "video_images_sans504/day01/Pasted image 20261208182447.png",
+    "video_images_sans504/day01/Pasted image 20261208182207.png",
+    "video_images_sans504/day01/Pasted image 20261208181822.png",
+    "video_images_sans504/day01/Pasted image 20261208181545.png",
+    "video_images_sans504/day01/Pasted image 20261208181326.png",
+    "video_images_sans504/day01/Pasted image 20261208181031.png",
+    "video_images_sans504/day01/Pasted image 20261208180420.png",
+    "video_images_sans504/day01/Pasted image 20261208180049.png",
+    "video_images_sans504/day01/Pasted image 20261208175930.png",
+    "video_images_sans504/day01",
+    "video_images_sans504",
+    "Welcome.md"
+  ]
+}
